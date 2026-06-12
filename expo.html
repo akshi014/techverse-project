@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tech Expo 2026 | Tech Verse</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #e0f7ff, #f5f9ff);
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: white;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 22px;
+    background: linear-gradient(to right,#0077ff,#00c6ff);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.back-btn {
+    padding: 8px 18px;
+    border-radius: 20px;
+    border: none;
+    background: linear-gradient(to right,#0077ff,#00c6ff);
+    color: white;
+    cursor: pointer;
+}
+
+/* Container */
+.container {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.container h1 {
+    font-size: 34px;
+    color: #0077ff;
+}
+
+.container p {
+    color: #555;
+}
+
+/* Card */
+.card {
+    background: white;
+    width: 360px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0,119,255,0.1);
+}
+
+.expo-btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border-radius: 25px;
+    border: none;
+    background: linear-gradient(to right,#0077ff,#00c6ff);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.expo-btn:hover {
+    transform: scale(1.05);
+}
+
+/* Success Message */
+.success {
+    display: none;
+    margin-top: 15px;
+    color: green;
+    font-weight: 600;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="logo">TECH VERSE</div>
+    <button class="back-btn" onclick="location.href='explore now.html'">⬅ Back</button>
+</div>
+
+<div class="container">
+    <h1>🧠 Tech Expo 2026</h1>
+    <p>Discover innovative startups, future technologies & live demos</p>
+
+```
+<div class="card">
+    <p><strong>📅 Date:</strong> May 2-3</p>
+    <p><strong>📍 Location:</strong> Bangalore</p>
+    <p><strong>🎯 Highlights:</strong> AI, Robotics, Startups</p>
+
+    <button class="expo-btn" onclick="enterExpo()">
+        Explore Now
+    </button>
+
+    <div class="success" id="msg">
+        ✅ Welcome to Tech Expo!
+    </div>
+</div>
+```
+
+</div>
+
+<script>
+function enterExpo() {
+    document.getElementById("msg").style.display = "block";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,277 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume Matcher | Tech Verse</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#e0f7ff,#f5f9ff);
+}
+
+/* navbar */
+.navbar{
+display:flex;
+justify-content:space-between;
+padding:20px 60px;
+background:white;
+box-shadow:0 4px 20px rgba(0,0,0,0.05);
+}
+
+.logo{
+font-weight:700;
+font-size:22px;
+background:linear-gradient(to right,#0077ff,#00c6ff);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.upload-container{
+text-align:center;
+margin-top:40px;
+}
+
+.upload-box{
+background:white;
+width:500px;
+margin:auto;
+padding:40px;
+border-radius:20px;
+box-shadow:0 15px 40px rgba(0,119,255,0.1);
+}
+
+.upload-box h2{
+color:#0077ff;
+}
+
+.file-input{
+margin-top:20px;
+}
+
+.btn{
+margin-top:20px;
+padding:12px 30px;
+border:none;
+border-radius:25px;
+background:linear-gradient(to right,#0077ff,#00c6ff);
+color:white;
+cursor:pointer;
+}
+
+/* skills */
+.skills{
+margin-top:30px;
+text-align:center;
+}
+
+.skill-tag{
+display:inline-block;
+background:#e6f3ff;
+padding:8px 15px;
+border-radius:20px;
+margin:5px;
+font-size:13px;
+}
+
+/* results */
+.results{
+padding:40px;
+}
+
+.section-title{
+font-size:22px;
+color:#0077ff;
+margin-bottom:20px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.05);
+}
+
+.card h3{
+color:#0077ff;
+}
+
+.match{
+color:green;
+font-size:13px;
+}
+
+.loader{
+display:none;
+margin-top:20px;
+}
+
+.spinner{
+border:4px solid #eee;
+border-top:4px solid #0077ff;
+border-radius:50%;
+width:30px;
+height:30px;
+animation:spin 1s linear infinite;
+margin:auto;
+}
+
+@keyframes spin{
+0%{transform:rotate(0deg)}
+100%{transform:rotate(360deg)}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+<div class="logo">TECH VERSE</div>
+</div>
+
+<div class="upload-container">
+
+<div class="upload-box">
+
+<h2>Upload Resume</h2>
+<p>Get matched events, internships & placements</p>
+
+<input type="file" id="resume" class="file-input">
+
+<br>
+
+<button class="btn" onclick="analyzeResume()">
+Analyze Resume
+</button>
+
+<div class="loader" id="loader">
+<div class="spinner"></div>
+<p>Analyzing Resume...</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="skills" id="skills"></div>
+
+<div class="results" id="results" style="display:none">
+
+<!-- EVENTS -->
+<div>
+<div class="section-title">Matched Events</div>
+<div class="cards" id="events"></div>
+</div>
+
+<br><br>
+
+<!-- INTERNSHIPS -->
+<div>
+<div class="section-title">Matched Internships</div>
+<div class="cards" id="internships"></div>
+</div>
+
+<br><br>
+
+<!-- PLACEMENTS -->
+<div>
+<div class="section-title">Matched Placements</div>
+<div class="cards" id="placements"></div>
+</div>
+
+</div>
+
+<script>
+
+function analyzeResume(){
+
+document.getElementById("loader").style.display="block";
+
+setTimeout(()=>{
+
+document.getElementById("loader").style.display="none";
+document.getElementById("results").style.display="block";
+
+/* FAKE AI SKILL EXTRACTION */
+const skills = ["HTML","CSS","JavaScript","React","Python"]
+
+/* show skills */
+let skillHTML="";
+skills.forEach(s=>{
+skillHTML+=`<span class="skill-tag">${s}</span>`
+})
+
+document.getElementById("skills").innerHTML=skillHTML;
+
+/* EVENTS */
+document.getElementById("events").innerHTML=`
+
+<div class="card">
+<h3>Frontend Hackathon</h3>
+<p>Anna University</p>
+<p class="match">Matched: HTML, CSS</p>
+</div>
+
+<div class="card">
+<h3>AI Workshop</h3>
+<p>PSG Tech</p>
+<p class="match">Matched: Python</p>
+</div>
+
+`;
+
+/* INTERNSHIPS */
+document.getElementById("internships").innerHTML=`
+
+<div class="card">
+<h3>Frontend Intern</h3>
+<p>Zoho</p>
+<p class="match">Matched: React</p>
+</div>
+
+<div class="card">
+<h3>Python Developer Intern</h3>
+<p>TCS</p>
+<p class="match">Matched: Python</p>
+</div>
+
+`;
+
+/* PLACEMENTS */
+document.getElementById("placements").innerHTML=`
+
+<div class="card">
+<h3>Software Engineer</h3>
+<p>Infosys</p>
+<p class="match">Matched: JS</p>
+</div>
+
+<div class="card">
+<h3>Web Developer</h3>
+<p>Wipro</p>
+<p class="match">Matched: HTML CSS</p>
+</div>
+
+`;
+
+},2000)
+
+}
+
+</script>
+
+</body>
+</html>

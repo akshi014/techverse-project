@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore | Tech Verse</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #e0f7ff, #f5f9ff);
+    color: #1a1a1a;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(to right, #0077ff, #00c6ff);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: white;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    background: linear-gradient(to right,#0077ff,#00c6ff);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.home-btn {
+    padding: 8px 20px;
+    border-radius: 25px;
+    border: none;
+    background: linear-gradient(to right, #0077ff, #00c6ff);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.container {
+    text-align: center;
+    margin-top: 70px;
+}
+
+.container h1 {
+    font-size: 38px;
+    background: linear-gradient(to right,#0077ff,#00c6ff);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 60px;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 15px 40px rgba(0,119,255,0.08);
+}
+
+.event-btn {
+    margin-top: 15px;
+    padding: 10px 22px;
+    border-radius: 25px;
+    border: none;
+    background: linear-gradient(to right, #0077ff, #00c6ff);
+    color: white;
+    cursor: pointer;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 30px;
+    background: white;
+    color: #777;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="logo">TECH VERSE</div>
+    <button class="home-btn" onclick="location.href='homepage.html'">
+        🏠 Home
+    </button>
+</div>
+
+<div class="container">
+    <h1>🚀 Explore Tech Activities</h1>
+    <p>Hackathons • Webinars • Paper Presentations • Tech Expo</p>
+</div>
+
+<div class="cards">
+
+```
+<!-- Hackathon -->
+<div class="card">
+    <h3>💻 National Hackathon 2026</h3>
+    <p><strong>Location:</strong> Chennai</p>
+    <p><strong>Date:</strong> April 10-11</p>
+    <p>Build innovative tech solutions and win exciting prizes.</p>
+
+    <button class="event-btn"
+    onclick="location.href='hackathon register.html'">
+    Register
+    </button>
+</div>
+
+<!-- Webinar -->
+<div class="card">
+    <h3>🎤 AI & ML Webinar</h3>
+    <p><strong>Location:</strong> Bangalore (Online)</p>
+    <p><strong>Date:</strong> March 25</p>
+    <p>Learn latest AI trends from industry experts.</p>
+
+    <button class="event-btn"
+    onclick="location.href='join now.html'">
+    Join Now
+    </button>
+</div>
+
+<!-- Paper -->
+<div class="card">
+    <h3>📄 Paper Presentation Fest</h3>
+    <p><strong>Location:</strong> Coimbatore</p>
+    <p><strong>Date:</strong> April 5</p>
+    <p>Present your technical ideas and research innovations.</p>
+
+    <button class="event-btn"
+    onclick="location.href='submit paper.html'">
+    Submit Paper
+    </button>
+</div>
+
+<!-- Expo -->
+<div class="card">
+    <h3>🧠 Tech Expo 2026</h3>
+    <p><strong>Location:</strong> Bangalore</p>
+    <p><strong>Date:</strong> May 2-3</p>
+    <p>Explore upcoming technologies & startup showcases.</p>
+
+    <button class="event-btn"
+    onclick="location.href='expo.html'">
+    Explore Expo
+    </button>
+</div>
+```
+
+</div>
+
+<div class="footer">
+    © 2026 Tech Verse | Empowering Next-Gen Engineers 🚀
+</div>
+
+</body>
+</html>
